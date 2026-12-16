@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriDirect AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            🌾 AgriDirect AI
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#market">Marketplace</a>
+            <a href="#ai">AI Insights</a>
+            <a href="#orders">Orders</a>
+        </nav>
+
+        <button
+    type="button"
+    class="farmer-btn"
+    onclick="openFarmerDashboard()"
+>
+    &#128104;&#8205;&#127793; Farmer Login
+</button>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-text">
+
+                <p class="tag">
+                    AI-POWERED AGRICULTURAL MARKETPLACE
+                </p>
+
+                <h1>
+                    From <span>Farm</span><br>
+                    Directly to Market
+                </h1>
+
+                <p class="description">
+                    Connect farmers directly with consumers and bulk buyers
+                    using AI-powered demand forecasting and smart logistics.
+                </p>
+
+                <div class="buttons">
+
+                    <button type="button" class="primary-btn" onclick="document.getElementById('market').scrollIntoView({behavior: 'smooth'})">
+                        &#128722; Explore Marketplace
+                    </button>
+
+                    <button type="button" class="secondary-btn" onclick="openFarmerDashboard()">
+                        &#127806; Sell Your Produce
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI MARKET CARD -->
+
+            <div class="hero-card">
+
+                <div class="crop-icon">
+                    &#127806;
+                </div>
+
+                <h2>AI Market Intelligence</h2>
+
+                <p>Tomato demand</p>
+
+                <div class="demand">
+
+                    <strong id="heroDemand">--</strong>
+
+                    <span id="heroLevel">Waiting for AI server</span>
+
+                </div>
+
+                <hr>
+
+                <p>Recommended price</p>
+
+                <h2 id="heroPrice">--</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features">
+
+            <div class="feature-card">
+
+                <div>&#129302;</div>
+
+                <h3>AI Demand Forecast</h3>
+
+                <p>
+                    Predict future crop demand using historical
+                    market data.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>&#128176;</div>
+
+                <h3>Smart Pricing</h3>
+
+                <p>
+                    Get AI-based price recommendations for
+                    your produce.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>&#128666;</div>
+
+                <h3>Smart Logistics</h3>
+
+                <p>
+                    Optimize delivery routes and reduce
+                    transportation costs.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>&#129309;</div>
+
+                <h3>Direct Connection</h3>
+
+                <p>
+                    Connect farmers directly with consumers
+                    and bulk buyers.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    
+
+        <!-- MARKETPLACE -->
+
+<section id="market" class="market">
+
+    <div class="section-title">
+
+        <p class="tag">
+            FRESH FROM FARM
+        </p>
+
+        <h2>Today's Marketplace</h2>
+
+        <p>
+            Buy directly from farmers and support better prices.
+        </p>
+
+    </div>
+
+
+    <div class="products">
+
+        <!-- TOMATO -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                🍅
+            </div>
+
+            <h3>Fresh Tomatoes</h3>
+
+            <p>Farmer: Ravi FPO</p>
+
+            <strong>₹23 / kg</strong>
+
+            <button
+                type="button"
+                class="buy-btn"
+                data-product="Fresh Tomatoes"
+                data-price="23"
+                onclick="startOrder(this)"
+            >
+                Buy Now
+            </button>
+
+        </div>
+
+
+        <!-- ONION -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                🧅
+            </div>
+
+            <h3>Fresh Onions</h3>
+
+            <p>Farmer: GreenGrow FPO</p>
+
+            <strong>₹29 / kg</strong>
+
+            <button
+                type="button"
+                class="buy-btn"
+                data-product="Fresh Onions"
+                data-price="29"
+                onclick="startOrder(this)"
+            >
+                Buy Now
+            </button>
+
+        </div>
+
+
+        <!-- POTATO -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+                🥔
+            </div>
+
+            <h3>Fresh Potatoes</h3>
+
+            <p>Farmer: Sri Farmers</p>
+
+            <strong>₹25 / kg</strong>
+
+            <button
+                type="button"
+                class="buy-btn"
+                data-product="Fresh Potatoes"
+                data-price="25"
+                onclick="startOrder(this)"
+            >
+                Buy Now
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- AI PREDICTION SECTION -->
+
+        <section id="ai" class="ai-section">
+
+            <div>
+
+                <p class="tag">
+                    ARTIFICIAL INTELLIGENCE
+                </p>
+
+                <h2>AI Market Prediction</h2>
+
+                <p>
+                    Enter a crop name and our AI prototype will
+                    estimate market demand and suggest a selling price.
+                </p>
+
+                <br>
+                <div class="prediction-inputs">
+
+    <input
+        id="cropInput"
+        type="text"
+        placeholder="Enter crop e.g. Tomato"
+    >
+
+    <select id="seasonInput">
+
+    <option value="">Select Season</option>
+
+    <option value="Summer">
+        Summer
+    </option>
+
+    <option value="Monsoon">
+        Monsoon
+    </option>
+
+    <option value="Winter">
+        Winter
+    </option>
+
+</select>
+
+    <input
+        id="priceInput"
+        type="number"
+        placeholder="Price per kg"
+        min="1"
+    >
+
+    <input
+        id="quantityInput"
+        type="number"
+        placeholder="Quantity (kg)"
+        min="1"
+    >
+
+
+
+<button onclick="generatePrediction()">
+    Predict Demand
+</button>
+            </div>
+            </div>
+
+
+            <!-- AI RESULT -->
+
+            <div
+                class="ai-result"
+                id="predictionResult"
+            >
+
+                <h3>Your prediction</h3>
+
+                <p>Enter crop details and click Predict Demand.</p>
+
+            </div>
+
+        </section>
+        <!-- ORDERS SECTION -->
+
+<section id="orders" class="orders-section">
+
+    <div class="section-title">
+
+        <p class="tag">
+            CONSUMER ORDERS
+        </p>
+
+        <h2>My Orders</h2>
+
+        <p>
+            Track your agricultural orders from farm to doorstep.
+        </p>
+
+    </div>
+
+    <div id="orderContainer" class="order-container">
+
+        <div class="no-order">
+
+            <h3>No orders yet</h3>
+
+            <p>
+                Your orders will appear here after you buy
+                fresh produce from the marketplace.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+ <!-- SMART LOGISTICS SECTION -->
+
+<section id="logistics" class="logistics-section">
+
+    <div class="section-title">
+
+        <p class="tag">
+            SMART LOGISTICS
+        </p>
+
+        <h2>AI-Powered Delivery Route</h2>
+
+        <p>
+            Optimize the delivery route from farmer to consumer
+            and reduce transportation time.
+        </p>
+
+    </div>
+
+
+    <div class="logistics-card">
+
+        <div class="location-box">
+
+            <div>
+                <span>FARMER</span>
+                <h3>Ravi FPO</h3>
+                <p>Collection Point</p>
+            </div>
+
+            <div class="arrow">
+                →
+            </div>
+
+            <div>
+                <span>BUYER</span>
+                <h3>Bengaluru</h3>
+                <p>Delivery Point</p>
+            </div>
+
+        </div>
+
+
+        <div class="logistics-details">
+
+            <div>
+                <span>Estimated Distance</span>
+                <strong>18.5 km</strong>
+            </div>
+
+            <div>
+                <span>Estimated Time</span>
+                <strong>42 min</strong>
+            </div>
+
+            <div>
+                <span>Route Status</span>
+                <strong>Optimized</strong>
+            </div>
+
+        </div>
+
+
+        <button
+            type="button"
+            onclick="optimizeRoute()"
+            class="primary-btn"
+        >
+            Optimize Delivery Route
+        </button>
+
+
+        <p id="routeResult" class="route-result"></p>
+
+    </div>
+
+ </section> 
+ 
+
+
+<!-- AI INSIGHTS DASHBOARD -->
+
+<section id="insights" class="insights-section">
+    <!-- VOICE ASSISTANT -->
+
+<section id="voice" class="voice-section">
+
+    <div class="section-title">
+
+        <p class="tag">
+            AI VOICE ASSISTANT
+        </p>
+
+        <h2>Talk to AgriDirect AI</h2>
+
+        <p>
+            Ask about crop demand, prices and your marketplace.
+        </p>
+
+    </div>
+
+    <div class="voice-card">
+
+        <div class="voice-icon">
+            🎙️
+        </div>
+
+        <h3>Ask AgriDirect AI</h3>
+
+        <p id="voiceStatus">
+            Click the button and speak your question.
+        </p>
+
+        <button
+            type="button"
+            class="voice-btn"
+            onclick="startVoiceAssistant()"
+        >
+            Start Voice Assistant
+        </button>
+
+        <div
+            id="voiceResponse"
+            class="voice-response"
+        ></div>
+
+    </div>
+
+ </section>
+
+    <div class="section-title">
+
+        <p class="tag">
+            AI MARKET ANALYTICS
+        </p>
+
+        <h2>AI Insights Dashboard</h2>
+
+        <p>
+            Understand crop demand, prices and available supply
+            using our AI-powered market data.
+        </p>
+
+    </div>
+
+
+    <div class="insights-grid">
+
+    <div class="insight-card">
+        <h3>Tomato</h3>
+        <p>Predicted Demand</p>
+        <strong id="tomatoDemand">--</strong>
+    </div>
+
+    <div class="insight-card">
+        <h3>Onion</h3>
+        <p>Predicted Demand</p>
+        <strong id="onionDemand">--</strong>
+    </div>
+
+    <div class="insight-card">
+        <h3>Potato</h3>
+        <p>Predicted Demand</p>
+        <strong id="potatoDemand">--</strong>
+    </div>
+
+</div>
+
+
+    <div class="chart-container">
+
+        <h3>Crop Demand Trend</h3>
+
+        <canvas id="demandChart"></canvas>
+
+    </div>
+
+</section>
+
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            &#127806; AgriDirect AI
+        </h3>
+
+        <p>
+            Connecting farmers directly with the market.
+        </p>
+
+        <p>
+            &copy; 2026 AgriDirect AI
+        </p>
+
+    </footer>
+
+
+
+
+<!-- JAVASCRIPT -->
+
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/chart.js@4.4.7/dist/chart.umd.js"></script>
+
+<script src="script.js"></script>
+
+
+
+
+
+</body>
+
+</html>

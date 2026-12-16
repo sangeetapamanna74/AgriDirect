@@ -1,0 +1,2116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6faf5;
+    color: #18351f;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    border-bottom: 1px solid #e2eadf;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #36523b;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #2f8f46;
+}
+
+.farmer-btn {
+    background: #2f8f46;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background: linear-gradient(135deg, #eef8ed, #ffffff);
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.tag {
+    color: #2f8f46;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #2f8f46;
+}
+
+.description {
+    font-size: 18px;
+    color: #617064;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: #2f8f46;
+    color: white;
+    border: none;
+}
+
+.secondary-btn {
+    background: white;
+    color: #2f8f46;
+    border: 1px solid #2f8f46;
+}
+
+/* AI CARD */
+
+.hero-card {
+    background: white;
+    width: 340px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.crop-icon {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.hero-card h2 {
+    margin-bottom: 15px;
+}
+
+.hero-card p {
+    color: #718071;
+    margin-top: 10px;
+}
+
+.demand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0 20px;
+}
+
+.demand strong {
+    color: #2f8f46;
+    font-size: 25px;
+}
+
+.demand span {
+    font-size: 13px;
+}
+
+.hero-card hr {
+    border: none;
+    border-top: 1px solid #e5eae5;
+}
+
+/* FEATURES */
+
+.features {
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    background: white;
+}
+
+.feature-card {
+    padding: 28px;
+    border: 1px solid #e5ebe4;
+    border-radius: 15px;
+    background: #fbfdfb;
+}
+
+.feature-card div {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #687568;
+    font-size: 14px;
+}
+
+/* MARKETPLACE */
+
+.market {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.section-title p:last-child {
+    color: #6b776b;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.product-image {
+    height: 180px;
+    background: #edf7eb;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.product-card p {
+    color: #707c70;
+    margin: 8px 0;
+}
+
+.product-card strong {
+    display: block;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2f8f46;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* AI SECTION */
+
+.ai-section {
+    margin: 20px 8% 90px;
+    padding: 60px;
+    border-radius: 25px;
+    background: #eaf6e8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.ai-section > div:first-child {
+    max-width: 550px;
+}
+
+.ai-section h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.ai-section p {
+    color: #637063;
+}
+
+.ai-result {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    min-width: 300px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.ai-result h1 {
+    font-size: 45px;
+    color: #2f8f46;
+}
+
+.ai-result h2 {
+    font-size: 28px;
+}
+
+.ai-result .high {
+    color: #2f8f46;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #17351e;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+footer p {
+    color: #c4d2c5;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .ai-section {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .farmer-btn {
+        display: none;
+    }
+}
+.prediction-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.prediction-inputs input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 180px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+    .prediction-inputs {
+        flex-direction: column;
+    }
+
+    .prediction-inputs input {
+        width: 100%;
+    }
+}
+.ai-section > div:first-child button {
+    background: #2f8f46;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.ai-section > div:first-child button:hover {
+    background: #267a3b;
+}
+/* AI RESULT CARD */
+
+.ai-result {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    min-width: 340px;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.result-header h3 {
+    font-size: 22px;
+    color: #18351f;
+}
+
+.result-label {
+    color: #637063;
+    margin-bottom: 5px;
+}
+
+.demand-number {
+    font-size: 50px;
+    color: #2f8f46;
+    margin: 0;
+}
+
+.demand-badge {
+    background: #eaf6e8;
+    color: #2f8f46;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.ai-result .high {
+    color: #2f8f46;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-top: 1px solid #e5eae5;
+    gap: 15px;
+}
+
+.result-row span {
+    color: #637063;
+}
+
+.result-row strong {
+    color: #18351f;
+    font-size: 17px;
+}
+
+.recommendation {
+    margin-top: 20px;
+    padding: 18px;
+    background: #eaf6e8;
+    border-radius: 12px;
+}
+
+.recommendation h4 {
+    color: #2f8f46;
+    margin-bottom: 6px;
+}
+
+.recommendation p {
+    color: #637063;
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* DEMAND LEVEL BADGE */
+
+.result-badge {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.result-badge.high {
+    background: #eaf6e8;
+    color: #2f8f46;
+}
+
+.result-badge.medium {
+    background: #fff4d6;
+    color: #a06b00;
+}
+
+.result-badge.low {
+    background: #fde8e8;
+    color: #b42318;
+}
+/* =============================
+   LIVE ORDER TRACKING
+============================= */
+
+.tracking-card {
+    margin-top: 20px;
+}
+
+.tracking-title {
+    margin: 20px 0;
+}
+
+.tracking-timeline {
+    position: relative;
+    margin: 25px 0;
+    padding-left: 10px;
+}
+
+.tracking-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    position: relative;
+    padding-bottom: 25px;
+}
+
+.tracking-step:last-child {
+    padding-bottom: 0;
+}
+
+.tracking-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.tracking-step.completed .tracking-dot {
+    background: #2e7d32;
+    color: white;
+    border-color: #2e7d32;
+}
+
+.tracking-step.active .tracking-dot {
+    background: #f9a825;
+    color: white;
+    border-color: #f9a825;
+}
+
+.tracking-step strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.tracking-step p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.track-order-btn {
+    margin-top: 10px;
+}
+/* AI INSIGHTS CHART */
+
+.chart-container {
+    width: 100%;
+    max-width: 850px;
+    height: 420px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.chart-container h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #18351f;
+    font-size: 22px;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 300px !important;
+}
+/* =============================
+   AI INSIGHTS DASHBOARD CARDS
+============================= */
+
+.insights-section {
+    padding: 90px 8%;
+    background: #f6faf5;
+}
+
+.insights-grid {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.insight-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #e5ebe4;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.insight-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.insight-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #18351f;
+}
+
+.insight-card p {
+    color: #687568;
+    margin-bottom: 12px;
+}
+
+.insight-card strong {
+    font-size: 38px;
+    color: #2f8f46;
+}
+
+@media (max-width: 700px) {
+
+    .insights-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =============================
+   VOICE ASSISTANT
+============================= */
+
+.voice-section {
+    padding: 90px 8%;
+    background: white;
+}
+
+.voice-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    text-align: center;
+    background: #f6faf5;
+    border: 1px solid #e5ebe4;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.voice-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.voice-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.voice-card p {
+    color: #687568;
+}
+
+.voice-btn {
+    margin-top: 20px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 9px;
+    background: #2f8f46;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.voice-btn:hover {
+    background: #267a3b;
+}
+
+.voice-response {
+    margin-top: 25px;
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+    color: #18351f;
+    font-weight: 600;
+    min-height: 20px;
+}
+/* ==============================
+   SMART LOGISTICS SECTION
+   ============================== */
+
+.logistics-section {
+    padding: 90px 8%;
+    background: #f6faf5;
+}
+
+/* Section heading */
+
+.logistics-section .section-title {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.logistics-section .section-title .tag {
+    color: #4f9b5f;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.logistics-section .section-title h2 {
+    color: #18351f;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.logistics-section .section-title > p:last-child {
+    color: #687568;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* Main logistics card */
+
+.logistics-card {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e2ebe1;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+}
+
+
+/* Farmer → Buyer */
+
+.location-box {
+    display: grid;
+    grid-template-columns: 1fr 100px 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    background: #f8fbf7;
+    border-radius: 18px;
+    border: 1px solid #e6eee5;
+}
+
+.location-box > div:not(.arrow) {
+    padding: 10px;
+}
+
+.location-box span {
+    display: block;
+    color: #6d796e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.location-box h3 {
+    color: #18351f;
+    font-size: 24px;
+    margin: 0 0 6px;
+}
+
+.location-box p {
+    color: #7a857b;
+    margin: 0;
+    font-size: 15px;
+}
+
+
+/* Arrow */
+
+.location-box .arrow {
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f5e9;
+    color: #2f8f46;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+
+/* Logistics details */
+
+.logistics-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.logistics-details > div {
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e5ebe4;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.logistics-details span {
+    display: block;
+    color: #687568;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.logistics-details strong {
+    display: block;
+    color: #18351f;
+    font-size: 24px;
+}
+
+
+/* Optimize button */
+
+.logistics-card .primary-btn {
+    display: block;
+    margin: 10px auto 0;
+    padding: 14px 28px;
+    background: #2f8f46;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.logistics-card .primary-btn:hover {
+    background: #247638;
+    transform: translateY(-2px);
+}
+
+
+/* Route result */
+
+.route-result {
+    text-align: center;
+    color: #2f8f46;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .logistics-section {
+        padding: 60px 5%;
+    }
+
+    .logistics-section .section-title h2 {
+        font-size: 32px;
+    }
+
+    .logistics-card {
+        padding: 20px;
+    }
+
+    .location-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .location-box .arrow {
+        transform: rotate(90deg);
+    }
+
+    .logistics-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==============================
+   CONSUMER ORDERS SECTION
+   ============================== */
+
+.orders-section {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+/* Orders heading */
+
+.orders-section .section-title {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.orders-section .section-title .tag {
+    color: #4f9b5f;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.orders-section .section-title h2 {
+    color: #18351f;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.orders-section .section-title > p:last-child {
+    color: #687568;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Order container */
+
+.order-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Order card */
+
+.order-card {
+    width: 100%;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2ebe1;
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+}
+
+/* No-order message */
+
+.no-order {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 50px 30px;
+    background: #f8fbf7;
+    border: 1px solid #e2ebe1;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.no-order h3 {
+    color: #18351f;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.no-order p {
+    max-width: 550px;
+    margin: 0 auto;
+    color: #687568;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .orders-section {
+        padding: 60px 5%;
+    }
+
+    .orders-section .section-title h2 {
+        font-size: 32px;
+    }
+
+    .order-card {
+        padding: 20px;
+    }
+}
+/* =================================
+   CONSUMER ORDERS SECTION
+   ================================= */
+
+.orders-section {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+/* Orders heading */
+
+.orders-section .section-title {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.orders-section .section-title .tag {
+    color: #4f9b5f;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.orders-section .section-title h2 {
+    color: #18351f;
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.orders-section .section-title > p:last-child {
+    color: #687568;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* Main order container */
+
+.orders-section .order-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+
+/* Order card */
+
+.orders-section .order-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2ebe1;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+}
+
+
+/* Order header */
+
+.orders-section .order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.orders-section .order-label {
+    margin: 0 0 7px;
+    color: #687568;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.orders-section .order-header h3 {
+    margin: 0;
+    color: #18351f;
+    font-size: 22px;
+}
+
+
+/* Order status */
+
+.orders-section .order-status {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #e8f5e9;
+    color: #2f8f46;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* Divider */
+
+.orders-section .order-card hr {
+    border: none;
+    border-top: 1px solid #e5ebe4;
+    margin: 25px 0;
+}
+
+
+/* Order details */
+
+.orders-section .order-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.orders-section .order-details > div {
+    padding: 20px;
+    background: #f8fbf7;
+    border: 1px solid #e5ebe4;
+    border-radius: 15px;
+}
+
+.orders-section .order-details span {
+    display: block;
+    color: #687568;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.orders-section .order-details strong {
+    display: block;
+    color: #18351f;
+    font-size: 17px;
+}
+
+
+/* Track order button */
+
+.orders-section .track-order-btn {
+    display: block;
+    margin: 28px auto 0;
+    padding: 13px 28px;
+    background: #2f8f46;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.orders-section .track-order-btn:hover {
+    background: #247638;
+    transform: translateY(-2px);
+}
+
+
+/* No order message */
+
+.orders-section .no-order {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 45px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e2ebe1;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+.orders-section .no-order h3 {
+    color: #18351f;
+    margin-bottom: 10px;
+}
+
+.orders-section .no-order p {
+    color: #687568;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   ORDER TRACKING
+   ================================= */
+
+.orders-section .tracking-title {
+    color: #18351f;
+    margin-bottom: 25px;
+}
+
+
+/* Timeline */
+
+.orders-section .tracking-timeline {
+    position: relative;
+    margin: 25px 0 35px;
+    padding-left: 10px;
+}
+
+.orders-section .tracking-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 14px 0;
+    color: #8a938b;
+}
+
+.orders-section .tracking-step strong {
+    color: #687568;
+}
+
+.orders-section .tracking-step p {
+    margin: 5px 0 0;
+    color: #8a938b;
+    font-size: 14px;
+}
+
+.orders-section .tracking-step.active strong {
+    color: #2f8f46;
+}
+
+.orders-section .tracking-step.completed strong {
+    color: #18351f;
+}
+
+.orders-section .tracking-dot {
+    min-width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf2ed;
+    color: #9aa49b;
+    border-radius: 50%;
+    font-size: 13px;
+}
+
+.orders-section .tracking-step.active .tracking-dot {
+    background: #e8f5e9;
+    color: #2f8f46;
+}
+
+.orders-section .tracking-step.completed .tracking-dot {
+    background: #2f8f46;
+    color: #ffffff;
+}
+
+
+/* Delivery map */
+
+.orders-section .delivery-map {
+    margin-top: 30px;
+}
+
+.orders-section .delivery-map h3 {
+    color: #18351f;
+    margin-bottom: 15px;
+}
+
+.orders-section #trackingMap {
+    width: 100%;
+    height: 380px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e2ebe1;
+}
+
+.orders-section .map-note {
+    margin-top: 10px;
+    color: #8a938b;
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* =================================
+   MOBILE
+   ================================= */
+
+@media (max-width: 800px) {
+
+    .orders-section {
+        padding: 60px 5%;
+    }
+
+    .orders-section .section-title h2 {
+        font-size: 32px;
+    }
+
+    .orders-section .order-card {
+        padding: 22px;
+    }
+
+    .orders-section .order-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .orders-section .order-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .orders-section .order-details {
+        grid-template-columns: 1fr;
+    }
+
+    .orders-section .track-order-btn {
+        width: 100%;
+    }
+
+    .orders-section #trackingMap {
+        height: 300px;
+    }
+}
+/* =================================
+   LIVE ORDER TRACKING - IMPROVED
+   ================================= */
+
+.orders-section .tracking-card {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.orders-section .tracking-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.orders-section .tracking-timeline {
+    position: relative;
+    margin: 20px 0 40px;
+    padding: 10px 0 10px 5px;
+}
+
+/* Connecting line */
+.orders-section .tracking-timeline::before {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 25px;
+    bottom: 25px;
+    width: 3px;
+    background: #e1e9e2;
+}
+
+.orders-section .tracking-step {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 15px 0;
+    z-index: 1;
+}
+
+.orders-section .tracking-dot {
+    min-width: 38px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf2ed;
+    color: #9aa49b;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 1px #dfe7df;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.orders-section .tracking-step.active .tracking-dot {
+    background: #2f8f46;
+    color: #ffffff;
+    box-shadow: 0 0 0 4px #e2f1e4;
+}
+
+.orders-section .tracking-step.completed .tracking-dot {
+    background: #2f8f46;
+    color: #ffffff;
+    box-shadow: 0 0 0 1px #2f8f46;
+}
+
+.orders-section .tracking-step strong {
+    display: block;
+    color: #687568;
+    font-size: 16px;
+    margin-top: 3px;
+}
+
+.orders-section .tracking-step.active strong {
+    color: #2f8f46;
+    font-size: 17px;
+}
+
+.orders-section .tracking-step.completed strong {
+    color: #18351f;
+}
+
+.orders-section .tracking-step p {
+    margin: 5px 0 0;
+    color: #8a938b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Tracking status badge */
+.orders-section #trackingStatus {
+    background: #e8f5e9;
+    color: #2f8f46;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Delivery map */
+.orders-section .delivery-map {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid #e5ebe4;
+}
+
+.orders-section .delivery-map h3 {
+    font-size: 22px;
+    color: #18351f;
+    margin-bottom: 18px;
+}
+
+.orders-section #trackingMap {
+    height: 400px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #dfe8df;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.orders-section .map-note {
+    margin-top: 12px;
+    color: #8a938b;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .orders-section .tracking-card {
+        padding: 22px;
+    }
+
+    .orders-section .tracking-title {
+        font-size: 23px;
+    }
+
+    .orders-section #trackingMap {
+        height: 300px;
+    }
+
+}
+/* =================================
+   FARMER DASHBOARD
+   ================================= */
+
+.farmer-dashboard-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 30, 20, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.farmer-dashboard {
+    width: 100%;
+    max-width: 950px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    box-sizing: border-box;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.farmer-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.dashboard-tag {
+    color: #4f9b5f;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+.farmer-dashboard-header h2 {
+    color: #18351f;
+    font-size: 34px;
+    margin: 0 0 10px;
+}
+
+.farmer-dashboard-header p:last-child {
+    color: #687568;
+    margin: 0;
+}
+
+.dashboard-close {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f1;
+    color: #18351f;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.dashboard-close:hover {
+    background: #e5eee5;
+}
+
+.farmer-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.farmer-dashboard-card {
+    padding: 24px;
+    background: #f8fbf7;
+    border: 1px solid #e2ebe1;
+    border-radius: 18px;
+}
+
+.farmer-dashboard-card span {
+    display: block;
+    color: #687568;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.farmer-dashboard-card strong {
+    display: block;
+    color: #18351f;
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+.farmer-dashboard-card p {
+    color: #8a938b;
+    font-size: 13px;
+    margin: 0;
+}
+
+.farmer-dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.farmer-dashboard-actions button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #2f8f46;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.farmer-dashboard-actions button:hover {
+    background: #247638;
+}
+
+@media (max-width: 800px) {
+
+    .farmer-dashboard {
+        padding: 25px;
+    }
+
+    .farmer-dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .farmer-dashboard-overlay {
+        padding: 12px;
+    }
+
+    .farmer-dashboard {
+        padding: 20px;
+    }
+
+    .farmer-dashboard-header h2 {
+        font-size: 27px;
+    }
+
+    .farmer-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .farmer-dashboard-actions {
+        flex-direction: column;
+    }
+
+    .farmer-dashboard-actions button {
+        width: 100%;
+    }
+
+}
+/* =================================
+   ADD CROP FORM
+   ================================= */
+
+.add-crop-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(15, 30, 20, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.add-crop-card {
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px;
+    box-sizing: border-box;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.add-crop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.add-crop-header h2 {
+    color: #18351f;
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.add-crop-header p:last-child {
+    color: #687568;
+    margin: 0;
+}
+
+.crop-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.crop-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #18351f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.crop-form input,
+.crop-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #dce6dc;
+    border-radius: 10px;
+    background: #f8fbf7;
+    color: #18351f;
+    font-size: 15px;
+    outline: none;
+}
+
+.crop-form input:focus,
+.crop-form select:focus {
+    border-color: #2f8f46;
+    background: #ffffff;
+}
+
+.add-crop-submit {
+    margin-top: 5px;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #2f8f46;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-crop-submit:hover {
+    background: #247638;
+}
+
+#cropFormResult {
+    margin: 0;
+    text-align: center;
+    color: #2f8f46;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 500px) {
+
+    .add-crop-overlay {
+        padding: 12px;
+    }
+
+    .add-crop-card {
+        padding: 22px;
+    }
+
+    .add-crop-header h2 {
+        font-size: 26px;
+    }
+
+}
+/* =================================
+   SAVED CROP DETAILS
+   ================================= */
+
+.crop-dashboard-card {
+    grid-column: span 2;
+}
+
+.saved-crop-details {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #dfe8df;
+}
+
+.saved-crop-details p {
+    margin: 6px 0;
+    color: #687568;
+    font-size: 13px;
+}
+
+.saved-crop-details strong {
+    display: inline;
+    color: #18351f;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .crop-dashboard-card {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 500px) {
+    .crop-dashboard-card {
+        grid-column: span 1;
+    }
+}
+/* =================================
+   SAVED CROP DETAILS
+   ================================= */
+
+.crop-dashboard-card {
+    grid-column: span 2;
+}
+
+.saved-crop-details {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #dfe8df;
+}
+
+.saved-crop-details p {
+    margin: 6px 0;
+    color: #687568;
+    font-size: 13px;
+}
+
+.saved-crop-details strong {
+    display: inline;
+    color: #18351f;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .crop-dashboard-card {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 500px) {
+    .crop-dashboard-card {
+        grid-column: span 1;
+    }
+}
+/* =================================
+   FARMER AI MARKET INSIGHTS
+   ================================= */
+
+.farmer-insights-card {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f8fbf7;
+    border: 1px solid #dfe9df;
+    border-radius: 18px;
+}
+
+.insights-header {
+    margin-bottom: 20px;
+}
+
+.insights-header span {
+    display: block;
+    color: #4f9b5f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.insights-header h3 {
+    margin: 0;
+    color: #18351f;
+    font-size: 22px;
+}
+
+.farmer-insights-card .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.farmer-insights-card .insights-grid > div {
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #e3ebe3;
+    border-radius: 12px;
+}
+
+.farmer-insights-card .insights-grid span {
+    display: block;
+    color: #687568;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.farmer-insights-card .insights-grid strong {
+    display: block;
+    color: #18351f;
+    font-size: 17px;
+}
+
+.insights-note {
+    margin: 18px 0 0;
+    color: #8a938b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.insights-loading {
+    color: #687568;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .farmer-insights-card .insights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .farmer-insights-card {
+        padding: 18px;
+    }
+
+    .farmer-insights-card .insights-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =================================
+   FARMER ORDERS PANEL
+   ================================= */
+
+.farmer-orders-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10001;
+    background: rgba(15, 30, 20, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.farmer-orders-card {
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px;
+    box-sizing: border-box;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.farmer-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.farmer-orders-header h2 {
+    color: #18351f;
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.farmer-orders-header p:last-child {
+    color: #687568;
+    margin: 0;
+}
+
+.farmer-order-item {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    padding: 22px;
+    background: #f8fbf7;
+    border: 1px solid #e2ebe1;
+    border-radius: 16px;
+}
+
+.farmer-order-item > div {
+    padding: 8px;
+}
+
+.farmer-order-item span {
+    display: block;
+    color: #687568;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.farmer-order-item strong {
+    display: block;
+    color: #18351f;
+    font-size: 15px;
+}
+
+.farmer-order-status {
+    color: #2f8f46 !important;
+}
+
+@media (max-width: 800px) {
+    .farmer-order-item {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .farmer-orders-overlay {
+        padding: 12px;
+    }
+
+    .farmer-orders-card {
+        padding: 22px;
+    }
+
+    .farmer-order-item {
+        grid-template-columns: 1fr;
+    }
+}
+/* =================================
+   FARMER ORDER STATUS
+   ================================= */
+
+.farmer-order-tracking {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #e2ebe1;
+}
+
+.farmer-order-tracking h3 {
+    margin: 0 0 20px;
+    color: #18351f;
+    font-size: 20px;
+}
+
+.farmer-order-status-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.farmer-status-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px;
+    background: #f8fbf7;
+    border: 1px solid #e2ebe1;
+    border-radius: 12px;
+}
+
+.farmer-status-step > span {
+    min-width: 30px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf2ed;
+    color: #8a938b;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.farmer-status-step.active {
+    border-color: #b9d9bd;
+    background: #f3faf3;
+}
+
+.farmer-status-step.active > span {
+    background: #2f8f46;
+    color: #ffffff;
+}
+
+.farmer-status-step strong {
+    display: block;
+    color: #687568;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.farmer-status-step.active strong {
+    color: #2f8f46;
+}
+
+.farmer-status-step p {
+    margin: 0;
+    color: #8a938b;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+@media (max-width: 500px) {
+    .farmer-order-tracking {
+        margin-top: 25px;
+    }
+
+    .farmer-status-step {
+        padding: 12px;
+    }
+}
